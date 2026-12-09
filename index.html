@@ -57,6 +57,8 @@
 		viewer.setDescription("");
 		
 		viewer.loadGUI(() => {
+                        const vrButton = Potree.utils.createVRButton(viewer);
+                        document.body.appendChild(vrButton);
 			viewer.setLanguage('en');
 			$("#menu_appearance").next().show();
 			$("#menu_tools").next().show();
